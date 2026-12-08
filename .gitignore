@@ -1,0 +1,37 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local biometric data, trained models, and attendance databases
+dataset/
+trainer/
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.yml
+*.yaml
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Temporary, video output, and OS cache files
+*.tmp
+*.log
+*.bak
+*.avi
+*.mp4
+.DS_Store
+Thumbs.db
